@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "POLERA HOMBRE DESTROYER94 TANK",
+    "price": 19990,
+    "description": "Tank top ligero y fresco, perfecto para los días de calor o entrenamientos urbanos.",
+    "imageUrl": "https://www.dcshoes.cl/media/catalog/product/l/a/latyzt05099_dckvj0_1_2.jpg",
+    "category": "Polera Sin Manga"
+  },
+  {
+    "id": "2",
+    "name": "POLERA HOMBRE DC STAR",
+    "price": 19990,
+    "description": "Polera DC STAR para hombre de DC SHOES perfecta para lucir con todo tipo de tenidas.",
+    "imageUrl": "https://www.dcshoes.cl/media/catalog/product/l/a/ladyzt04985_dccqf0_1.jpg",
+    "category": "Polera Manga Corta"
+  },
+  {
+    "id": "3",
+    "name": "POLERON HOMBRE DC STAR PH",
+    "price": 39990,
+    "description": "Polerón de color negro con un diseño holgado o oversized de 85% Algodón y 15% Poliéster.",
+    "imageUrl": "https://www.dcshoes.cl/media/catalog/product/l/a/ladysf03077_kvj0_1.jpg",
+    "category": "Poleron"
+  },
+  {
+    "id": "4",
+    "name": "BUZO HOMBRE BASELINE",
+    "price": 49990,
+    "description": "Buzo de hombre modelo Baseline de color negro que presenta un corte estándar con un diseño casual y deportivo.",
+    "imageUrl": "https://www.dcshoes.cl/media/catalog/product/a/d/adyfb03069_dckvj0_1_1.jpg",
+    "category": "Buzo"
+  },
+  {
+    "id": "5",
+    "name": "ZAPATILLA HOMBRE MANTECA 4",
+    "price": 79990,
+    "description": "La DC Manteca 4 es un clásico indiscutido del skate, con todo el ADN de la marca que marcó una era. Su diseño robusto, materiales duraderos y estética inconfundible la convirtieron en un ícono, y hoy sigue vigente como una de las siluetas más confiables tanto para patinar como para el día a día.",
+    "imageUrl": "https://www.dcshoes.cl/media/catalog/product/d/c/dc01732258_dc258_1_2_1.jpg",
+    "category": "Zapatillas"
+  },
+  {
+    "id": "6",
+    "name": "ZAPATILLA HOMBRE COURT GRAFFIK SE",
+    "price": 69990,
+    "description": "Las icónicas Court Graffik mejoran con los años. La clásica silueta ancha evoluciona constantemente con colores de moda, llamativo logo DC y nuevos tejidos que destacan entre la multitud. Un básico atemporal con todo el ADN de DC Shoes.",
+    "imageUrl": "https://www.dcshoes.cl/media/catalog/product/d/c/dc01665200_dc200_1_2.jpg",
+    "category": "Zapatillas"
+  }
+]
